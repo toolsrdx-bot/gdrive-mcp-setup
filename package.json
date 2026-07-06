@@ -1,0 +1,20 @@
+{
+  "name": "gdrive-mcp-setup",
+  "version": "1.0.0",
+  "description": "Reusable, project-agnostic Google Drive MCP server for Claude Code, authenticated with a service account. Share a Drive folder with the service-account email and Claude can search/list/download from it — no OAuth, no per-user login, no token expiry.",
+  "type": "module",
+  "main": "src/server.mjs",
+  "bin": {
+    "gdrive-mcp": "src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "smoke-test": "node scripts/smoke-test.mjs"
+  },
+  "keywords": ["mcp", "google-drive", "service-account", "claude-code", "claude"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "googleapis": "^173.0.0"
+  }
+}

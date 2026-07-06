@@ -1,0 +1,13 @@
+# NEVER commit credentials — service-account keys are private keys
+*.json
+!package.json
+!package-lock.json
+key.json
+*-key.json
+*credentials*
+*service-account*
+gcp-oauth*
+
+node_modules/
+*.log
+.DS_Store
